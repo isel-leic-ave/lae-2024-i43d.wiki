@@ -1,6 +1,6 @@
-# Languages and Managed Runtimes 2024 Summer
+# Languages and Managed Runtimes 2022 Summer
 
-* [Slack](isel-leic-lae-2024.slack.com) - Use your ISEL email address (e.g. a87956@alunos.isel.pt) and jin the channel of your classroom (e.g. #i43d-miguel)
+* [Slack](https://isel-leic-lae-2024.slack.com) - Use your ISEL email address (e.g. a87956@alunos.isel.pt) and join the channel of your classroom (e.g. #i41d-miguel)
 * [Lessons](lessons)
 * [Evaluation _em português_](evaluation)
 * [Bibliography and Tools](bibliography)
@@ -25,4 +25,3 @@
 1. Generic methods and Lazy evaluation:
    * Iterators versus [Sequences](https://kotlinlang.org/docs/sequences.html) (`yield` operator);
    * Generics and Reified type parameters.
-
