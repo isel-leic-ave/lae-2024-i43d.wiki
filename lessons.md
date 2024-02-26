@@ -20,6 +20,9 @@
   * Central Repository (e.g. Maven Central Repository, Nuget, NPM, etc)
 * Examples of languages targeting JVM: Java, kotlin, Scala, Clojure.
 * Examples of languages targeting Node: JavaScript, TypeScript, Kotlin.
+* JVM runs `.class` modules with **bytecode**
+* JVM translates **bytecode** to machine code (e.g. IA-32, AMD64, etc depending of the CPU) 
+* In Javascript ecosystem modules are deployed in source code i.e. Javascript.
 * Distinguish between Programming Language <versus> VM
 
 ## <a name="aula-02">Lesson 02 - ....</a>
