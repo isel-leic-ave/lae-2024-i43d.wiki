@@ -23,7 +23,7 @@
 * JVM runs `.class` modules with **bytecode**
 * JVM translates **bytecode** to machine code (e.g. IA-32, AMD64, etc depending of the CPU) 
 * In Javascript ecosystem modules are deployed in source code i.e. Javascript.
-* Distinguish between Programming Language <versus> VM
+* Distinguish between Programming Language `<versus>` VM
 
 ## <a name="aula-02">Lesson 02 - ....</a>
 
