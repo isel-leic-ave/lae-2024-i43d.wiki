@@ -1,6 +1,7 @@
 **Lessons:**
 * _26-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
 * _26-02-2024_ - [Lesson 02 - Metadata, Classpath and Java Type System introduction](#aula-02)
+* _27-02-2024_ - [Lesson 03 - Members and static vs instance (non-static)](#aula-03)
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -33,8 +34,8 @@
   * In a `.class` the metadata provides a **description** and **structure** of a **Type**.
 * Using javap -c -p AppKt.class to inspect **metadata** and **bytecode** definition of class `AppKt`
 * CLASSPATH
-  * e.g. -cp . - local folder
-  * e.g. -cp '.:~/JetBrains/IntelliJIdea2022.2/plugins/Kotlin/lib/*'
+  * e.g. `-cp . - local folder`
+  * e.g. `-cp '.:~/JetBrains/IntelliJIdea2022.2/plugins/Kotlin/lib/*'`
   * (for windows use ; rather than :)
 ***
 * _Type System_ - Set of **rules** and principles that specify how types are **defined** and **behave**.
@@ -42,6 +43,14 @@
 * Classes have **Members**
 * **Members** may be: _Fields_ or _Methods_.
 * There are **NO properties** in Java Type System.
-* Using `javap -p StudentPerson.class` to inspect **metadata**
+* Using `javap -p Person.class` to inspect **metadata**
 * The **fully qualified name** of a class includes its _package name_.
 * **Constructor** is a method with the name `<init>` returning void.
+
+## <a name="aula-03">Lesson 03 - Members and static vs instance (non-static)</a>
+
+* Member access syntax: `Receiver.Member`.
+* The **Receiver** is the target of the member access and it is a **Type** (for static members) or an **Object** (for non-static/instance members).
+* JOL - _Java Object Layout_.
+* **Object header** = **mark word** (used for hash, locks, GC, etc) + **class word** (class-specific metadata).
+* Fields alignment, reorder and padding gap.
