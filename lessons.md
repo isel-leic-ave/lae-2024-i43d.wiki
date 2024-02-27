@@ -1,8 +1,8 @@
 **Lessons:**
-* _21-02-2024_ - [Lesson 00 - Presentation](#aula-00)
-* _03-03-2023_ - 
+* _26-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
+* _26-02-2024_ - [Lesson 02 - Metadata, Classpath and Java Type System introduction](#aula-02)
 
-## <a name="aula-00">Lesson 00 - Introduction and Modern VMs, e.g. JVM, Node</a>
+## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
 * Bibliography and Lecturing methodology: github and slack.
 * Tools: `javac`, `javap`, `kotlinc`, JDK 17 and `gradle`.
@@ -16,14 +16,32 @@
   * Compiler,
   * Programming languages,
   * Standard libraries,
-  * Dependencies manager (e.g. gradle, maven)
+  * Dependency manager (e.g. gradle, maven)
   * Central Repository (e.g. Maven Central Repository, Nuget, NPM, etc)
 * Examples of languages targeting JVM: Java, kotlin, Scala, Clojure.
 * Examples of languages targeting Node: JavaScript, TypeScript, Kotlin.
-* JVM runs `.class` modules with **bytecode**
+* JVM runs `.class` files with **bytecode**
 * JVM translates **bytecode** to machine code (e.g. IA-32, AMD64, etc depending of the CPU) 
 * In Javascript ecosystem modules are deployed in source code i.e. Javascript.
 * Distinguish between Programming Language `<versus>` VM
 
-## <a name="aula-02">Lesson 02 - ....</a>
+## <a name="aula-02">Lesson 02 - Metadata, Classpath and Java Type System introduction</a>
 
+* One file `.class` for each _class_ definition
+* **Metadata**:
+  * _data that provides information about other data_
+  * In a `.class` the metadata provides a **description** and **structure** of a **Type**.
+* Using javap -c -p AppKt.class to inspect **metadata** and **bytecode** definition of class `AppKt`
+* CLASSPATH
+  * e.g. -cp . - local folder
+  * e.g. -cp '.:~/JetBrains/IntelliJIdea2022.2/plugins/Kotlin/lib/*'
+  * (for windows use ; rather than :)
+***
+* _Type System_ - Set of **rules** and principles that specify how types are **defined** and **behave**.
+* Two kinds of types: **Primitive** and **Reference** types.
+* Classes have **Members**
+* **Members** may be: _Fields_ or _Methods_.
+* There are **NO properties** in Java Type System.
+* Using `javap -p StudentPerson.class` to inspect **metadata**
+* The **fully qualified name** of a class includes its _package name_.
+* **Constructor** is a method with the name `<init>` returning void.
