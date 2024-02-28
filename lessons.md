@@ -51,6 +51,8 @@
 
 * Member access syntax: `Receiver.Member`.
 * The **Receiver** is the target of the member access and it is a **Type** (for static members) or an **Object** (for non-static/instance members).
-* JOL - _Java Object Layout_.
+* JOL - _Java Object Layout_:
+  * `java -cp .;jol-cli-0.17-full.jar org.openjdk.jol.Main estimates <classqualifiedname>``
+  * (linux replace `;` by `:` on `-cp` (_classpath_))
 * **Object header** = **mark word** (used for hash, locks, GC, etc) + **class word** (class-specific metadata).
 * Fields alignment, reorder and padding gap.

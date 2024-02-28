@@ -1,18 +1,18 @@
 Share your code with user `fmcarvalho` in a private Github repository named `isel-lae-2024-your_number`.
+Create a new folder for each homework.
 
-## Homework 01 - Kotlin and Java interoperability (_27-2-2024_)
+## Homework 01 - Kotlin and Java interoperability (_28-2-2024_)
 
-Use `javap -c AppKt` to analyze the resulting bytecode of `AppKt.class`. 
+On folder [`lesson03-TPC`](https://github.com/isel-leic-ave/lae-2024-i43d/tree/main/lesson03-TPC) run `javap -c apps/Amber.class` to analyze the **metadata** of `Amber.class`. 
 
-Implement a java class `Date` that satisfies the execution of `AppKt`.
+1. Write in Java an equivalent class to the output produced by `javap`
 
-## Homework 02 - Java static members (_27-2-2023_)
+2. Make a prediction about the expected **layout** and **size** of an instance of the `Amber` class 
+in the JVM 64-bit model, 8-byte alignment and no compressed references. Save your design in a file `amber-layout.txt`
 
-Use `javap -c Person.class` to analyze the resulting bytecode of `Person.class`
-and complete `App.java` to access the count method of Person type.
+3. Verify your expectations in point 2 comparing it to the result of the output  of JOL for
+`Hotspot Layout Simulation (JDK 15, 64-bit model, NO compressed references, NO compressed classes, 8-byte aligned)`. Run JOL with:
 
-Then, implement in java an equivalent class `Person.java` and remove the latter `Person.kt`
+`java -cp .;jol-cli-0.17-full.jar org.openjdk.jol.Main estimates apps.Amber`
 
-## Homework 03 - Reflection (_01-3-2023_)
-
-....
+**NOTE: Replace `;` by `:` on `-cp` if you are using a linux-based terminal**
