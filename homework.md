@@ -3,7 +3,7 @@ Create a new folder for each homework.
 
 ## Homework 01 - Metadata and Objects Layout (_28-2-2024_)
 
-On folder [`lesson03-TPC`](https://github.com/isel-leic-ave/lae-2024-i43d/tree/main/lesson03-TPC) run `javap -c apps/Amber.class` to analyze the **metadata** of `Amber.class`. 
+On folder [`lesson03-TPC`](https://github.com/isel-leic-ave/lae-2024-i43d/tree/main/lesson03-TPC) run `javap -p apps/Amber.class` to analyze the **metadata** of `Amber.class`. 
 
 1. Write in Java an equivalent class to the output produced by `javap`
 
