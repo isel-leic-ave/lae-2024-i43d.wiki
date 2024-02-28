@@ -1,7 +1,7 @@
 Share your code with user `fmcarvalho` in a private Github repository named `isel-lae-2024-your_number`.
 Create a new folder for each homework.
 
-## Homework 01 - Kotlin and Java interoperability (_28-2-2024_)
+## Homework 01 - Metadata and Objects Layout (_28-2-2024_)
 
 On folder [`lesson03-TPC`](https://github.com/isel-leic-ave/lae-2024-i43d/tree/main/lesson03-TPC) run `javap -c apps/Amber.class` to analyze the **metadata** of `Amber.class`. 
 
