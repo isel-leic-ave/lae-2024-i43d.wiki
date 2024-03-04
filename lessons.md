@@ -2,6 +2,8 @@
 * _26-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
 * _26-02-2024_ - [Lesson 02 - Metadata, Classpath and Java Type System introduction](#aula-02)
 * _27-02-2024_ - [Lesson 03 - Members and static vs instance (non-static)](#aula-03)
+* _04-03-2024_ - [Lesson 04 - Boxing and Unboxing](#aula-04)
+
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -56,3 +58,26 @@
   * (linux replace `;` by `:` on `-cp` (_classpath_))
 * **Object header** = **mark word** (used for hash, locks, GC, etc) + **class word** (class-specific metadata).
 * Fields alignment, reorder and padding gap.
+
+## <a name="aula-04">Lesson 04 - Boxing and Unboxing</a>
+
+* **Static initializer**: initializes static fields.
+* **Immutable** values: 
+  * **constant** value calculated at **compile time**, e.g. Kotlin `const`
+  * **immutable**,  yet dynamically initializable
+* **_Boxing_** and **_Unboxing_**.
+* _Boxing_ : `<Wrapper>.valueOf(value)`
+  1. Heap allocation
+  2. Object header initialization
+  3. Copy value
+* _Unboxing_: `<Wrapper Instance>.<primitive>Value()`, e.g. `nr.intValue()`
+
+## <a name="aula-05">Lesson 06 - Boxing and Unboxing</a>
+
+* Nested classes.
+* Inner classes: non-static in Java or `inner` in Kotlin.
+* Abstract classes cannot be directly instantiated.
+* Interfaces represent abstract types that cannot be instantiated too.
+* **Override** 
+* Names collision and Member access ambiguity
+* Methods call resolution
