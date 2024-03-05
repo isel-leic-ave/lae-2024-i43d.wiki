@@ -72,7 +72,7 @@
   3. Copy value
 * _Unboxing_: `<Wrapper Instance>.<primitive>Value()`, e.g. `nr.intValue()`
 
-## <a name="aula-05">Lesson 06 - Boxing and Unboxing</a>
+## <a name="aula-05">Lesson 05 - Nested, Inner, Abstract classes, Virtual Methods</a>
 
 * Nested classes.
 * Inner classes: non-static in Java or `inner` in Kotlin.
@@ -80,4 +80,4 @@
 * Interfaces represent abstract types that cannot be instantiated too.
 * **Override** 
 * Names collision and Member access ambiguity
-* Methods call resolution
+* Methods call resolution: Fields, Methods, and Virtual Methods.
