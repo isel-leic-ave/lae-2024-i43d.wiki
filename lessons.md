@@ -3,7 +3,8 @@
 * _26-02-2024_ - [Lesson 02 - Metadata, Classpath and Java Type System introduction](#aula-02)
 * _27-02-2024_ - [Lesson 03 - Members and static vs instance (non-static)](#aula-03)
 * _04-03-2024_ - [Lesson 04 - Boxing and Unboxing](#aula-04)
-
+* _04-03-2024_ - [Lesson 05 - Nested, Inner, Abstract classes, Virtual Methods](#aula-05)
+* _05-03-2024_ - [Lesson 06 - Anonymous Types](#aula-06)
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -74,10 +75,16 @@
 
 ## <a name="aula-05">Lesson 05 - Nested, Inner, Abstract classes, Virtual Methods</a>
 
-* Nested classes.
-* Inner classes: non-static in Java or `inner` in Kotlin.
-* Abstract classes cannot be directly instantiated.
-* Interfaces represent abstract types that cannot be instantiated too.
+* **Nested** classes.
+* **Inner** classes: non-static in Java or `inner` in Kotlin.
+* **Abstract** classes cannot be directly instantiated.
+* **Interfaces** represent **abstract** types that cannot be instantiated too.
 * **Override** 
-* Names collision and Member access ambiguity
-* Methods call resolution: Fields, Methods, and Virtual Methods.
+* Names **collision** and Member access ambiguity
+* Methods call **resolution**: Fields, Methods, and Virtual Methods.
+
+## <a name="aula-06">Lesson 06 - Anonymous Types</a>
+
+* **Anonymous Classes** in Java
+* **Object Expressions** in Kotlin
+* Resulting types from compilation
