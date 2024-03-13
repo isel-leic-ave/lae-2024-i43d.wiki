@@ -131,3 +131,5 @@
 * `KParameter` property `isOptional`
 * `KClass`::`createInstance()`
 * `KFunction`::`call()`
+
+<a href="http://yuml.me/isel/preview/kotlin-reflect"><img src="https://yuml.me/isel/kotlin-reflect.svg"></a>
