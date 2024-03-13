@@ -120,10 +120,9 @@
 * **Reflection**  _object oriented_ API for _metadata_
 * **Reflection** `--->` _metadata_ `--->` **Type System**
 * **Type System**: _types have members_
-* **Kotlin Reflection API** (`kotlin.reflect`): 
-  * `KClass` `----->*` `KCallable`
-  * `KClass` is representing a type in Kotlin.
-  * `KCallable` is representing a member in Kotlin.
+* **Kotlin Reflection API**: `KClass` `----->*` `KCallable`
+  * An instance of `KClass` may represent a **type** in Kotlin.
+  * An instance of `KCallable` may represent a **member** in Kotlin.
 * `KCallable` base type of `KFunction` and `KProperty`
 * `KProperty` and `KMutableProperty`
 * `KCallable` `----->*` `KParameter`
