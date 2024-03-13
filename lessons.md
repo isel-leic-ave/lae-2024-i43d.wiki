@@ -114,6 +114,9 @@
   * private constructor
   * Singleton instance in static INSTANCE field;
 * **companion object** -  specific type of object declaration associated with its owner class.
+***
+* Function Types
+* Kotlin compiler generates an _anonymous class: that implements the interface aligned with the respective function type.
 
 ## <a name="aula-09">Lesson 09 - Kotlin Reflection</a>
 
