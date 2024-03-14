@@ -68,3 +68,66 @@ public static void main(String[] args) {
 </td>
 </tr>
 </table>
+
+## Homework 03 - Reflection (_14-3-2023_)
+
+The program [App.kt from
+lesson09-TPC](https://github.com/isel-leic-ave/lae-2024-i43d/blob/main/lesson09-TPC/src/main/kotlin/pt/isel/App.kt)
+is designed to inspect and print the members of accessible types found in the
+classpath.
+
+The module [lesson09-TPC](https://github.com/isel-leic-ave/lae-2024-i43d/blob/main/lesson09-TPC)
+contains some dummy classes in the resources folder to illustrate the functionality of this program.
+
+1. Analyze the program [App.kt from
+lesson09-TPC](https://github.com/isel-leic-ave/lae-2024-i43d/blob/main/lesson09-TPC/src/main/kotlin/pt/isel/App.kt)
+and examine the output produced during its execution.
+Next, we present a portion of the expected output:
+```
+var SavingsAccount.annualInterestRate: kotlin.Double
+var SavingsAccount.balance: kotlin.Long
+fun SavingsAccount.accrueMonthlyInterest(): kotlin.Unit
+fun SavingsAccount.deposit(kotlin.Long): kotlin.Unit
+fun SavingsAccount.monthlyInterest(): kotlin.Long
+fun SavingsAccount.withdraw(kotlin.Long): kotlin.Unit
+fun SavingsAccount.equals(kotlin.Any?): kotlin.Boolean
+fun SavingsAccount.hashCode(): kotlin.Int
+fun SavingsAccount.toString(): kotlin.String
+var Point.x: kotlin.Int
+var Point.y: kotlin.Int
+fun Point.print(): kotlin.Unit
+...
+```
+
+2. Implement the utility function `callParameterlessMethod(owner: KClass<*>, func: KCallable<*>)`
+that prints the result of invoking the given function `func` if it returns
+something other than `Unit` and if it has a single argument corresponding to the
+instance parameter.
+
+**In such cases, an instance of the `owner` class should be created and passed as
+the argument.**
+
+Next, we present a portion of the expected output:
+
+```
+var SavingsAccount.annualInterestRate: kotlin.Double
+ >>>> 0.7
+var SavingsAccount.balance: kotlin.Long
+ >>>> 100
+fun SavingsAccount.accrueMonthlyInterest(): kotlin.Unit
+fun SavingsAccount.deposit(kotlin.Long): kotlin.Unit
+fun SavingsAccount.monthlyInterest(): kotlin.Long
+ >>>> 5
+fun SavingsAccount.withdraw(kotlin.Long): kotlin.Unit
+fun SavingsAccount.equals(kotlin.Any?): kotlin.Boolean
+fun SavingsAccount.hashCode(): kotlin.Int
+ >>>> 1807015220
+fun SavingsAccount.toString(): kotlin.String
+ >>>> SavingsAccount@7d9f158f
+var Point.x: kotlin.Int
+ >>>> 0
+var Point.y: kotlin.Int
+ >>>> 0
+fun Point.print(): kotlin.Unit
+fun Point.equals(kotlin.Any?): kotlin.Boolean
+```
