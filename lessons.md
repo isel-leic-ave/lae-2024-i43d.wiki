@@ -8,6 +8,7 @@
 * _11-03-2024_ - [Lesson 07 - Kotlin to Java type system](#aula-07)
 * _11-03-2024_ - [Lesson 08 - Object declarations](#aula-08)
 * _12-03-2024_ - [Lesson 09 - Kotlin Reflection](#aula-09)
+* _18-03-2024_ - [Lesson 10 - KClass, KType and classifier](#aula-10)
 
 ***
 
@@ -136,3 +137,25 @@
 * `KFunction`::`call()`
 
 <a href="http://yuml.me/isel/preview/kotlin-reflect"><img src="https://yuml.me/isel/kotlin-reflect.svg"></a>
+
+## <a name="aula-10">Lesson 10 - KClass, KType and classifier</a>
+
+* To directly reference a `KType`, we use the `typeOf` function.
+* `KType` holds information about nullability and type arguments.
+* `KType` properties: `isMarkedNullable`, `arguments`, and `classifier`.
+  * `arguments` provide information about the type arguments
+  * `classifier` provides a reference tp the associated class.
+***
+* Implement an utility extension `Appendable.log(obj:Any)`
+* Test with Kotlin domain classes and Java domain classes
+* `Appendable.logGetters(obj:Any)` in Kotlin to inspect Java getters:
+  * methods with prefix `get`
+  * a single argument corresponding to the instance parameter
+  * return type different from `Unit`:
+  * e.g. `m.returnType.classifier != Unit::class`
+
+## <a name="aula-11">Lesson 11 - NaiveMapper</a>
+
+* 1st version through mutable properties
+* 2nd version through constructor parameters
+
