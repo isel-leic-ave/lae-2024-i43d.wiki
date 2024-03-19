@@ -167,6 +167,7 @@
   * The destination type must have a parameterless constructor
   * The source and destination properties share the *same name and type*
   * The destination properties are *mutable*
-* 2nd version - through constructor parameters
+* 2nd version - through constructor parameters:
+  * Call constructor via: `fun call(vararg args: Any?): R`
 
 
