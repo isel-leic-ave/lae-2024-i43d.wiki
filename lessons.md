@@ -149,6 +149,7 @@
      * `KClassifier` is the base type of `KClass`
 ***
 * Implement an utility extension `Appendable.log(obj:Any)`
+* `isAccessible` - Provides a way to suppress JVM access checks for a callable.
 * Test with Kotlin domain classes and Java domain classes
 * `Appendable.logGetters(obj:Any)` in Kotlin to inspect Java getters:
   * methods with prefix `get`
