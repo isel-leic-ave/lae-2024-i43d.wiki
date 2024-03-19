@@ -182,7 +182,7 @@
 ***
 * **Annotations** in the JVM are a **form of metadata** that can be added to Java classes, methods, fields, and other program elements.
 * **Annotations** are **strongly typed**
-* Each annotation inherits from `java.lang.annotation.Annotation``
+* Each annotation inherits from `java.lang.annotation.Annotation`
 * E.g. JUnit annotation `@Test` corresponds to the following type:
 ```java
 public interface org.junit.Test extends java.lang.annotation.Annotation{...}
@@ -192,7 +192,7 @@ public interface org.junit.Test extends java.lang.annotation.Annotation{...}
   * `findAnnotation<T>(): T`
   * `hasAnnotation<T>(): Bool`
 * When a Kotlin member generates multiple Java members, there are multiple potential locations.
-* Use **site target* to explicitly specify the destination location within the metadata.
-* e.g. `@property:MapProp("from") val country: String`
+* Use **site target** to explicitly specify the destination location within the metadata:
+  * e.g. `@property:MapProp("from") val country: String`
 * Specify the allowed elements with the `@Target` annotation.
 * Enhance `NaiveMapper` to map properties to parameters with different name through the annotation `@MapProp`
