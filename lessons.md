@@ -140,11 +140,13 @@
 
 ## <a name="aula-10">Lesson 10 - KClass, KType and classifier</a>
 
-* To directly reference a `KType`, we use the `typeOf` function.
+* To directly reference a `KType`, we use the `typeOf` function:
+  * e.g. `func.returnType != typeOf<Unit>()`
 * `KType` holds information about nullability and type arguments.
 * `KType` properties: `isMarkedNullable`, `arguments`, and `classifier`.
-  * `arguments` provide information about the type arguments
-  * `classifier` provides a reference tp the associated class.
+  * `arguments` provide information about the type arguments (i.e. `List<KType>`)
+  * `classifier` provides a reference to the associated class (i.e. `KClassifier`).
+     * `KClassifier` is the base type of `KClass`
 ***
 * Implement an utility extension `Appendable.log(obj:Any)`
 * Test with Kotlin domain classes and Java domain classes
@@ -156,6 +158,15 @@
 
 ## <a name="aula-11">Lesson 11 - NaiveMapper</a>
 
-* 1st version through mutable properties
-* 2nd version through constructor parameters
+* `NaiveMapper`, takes inspiration from libraries like `AutoMapper` or `MapStruct`:
+  * Simplify the process of mapping data between objects of different types by
+    copying values from properties of one object to corresponding properties of
+    another object.
+  * Offers an extension function like `Any.mapTo(dest: KClass<*>): Any `
+* 1st version - through mutable properties (i.e. `KMutableProperty`):
+  * The destination type must have a parameterless constructor
+  * The source and destination properties share the *same name and type*
+  * The destination properties are *mutable*
+* 2nd version - through constructor parameters
+
 
