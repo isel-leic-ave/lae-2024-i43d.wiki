@@ -11,6 +11,9 @@
 * _18-03-2024_ - [Lesson 10 - KClass, KType and classifier](#aula-10)
 * _18-03-2024_ - [Lesson 11 - NaiveMapper](#aula-11)
 * _19-03-2024_ - [Lesson 12 - Annotations](#aula-12)
+* _26-03-2024_ - [Lesson 13 - Lab 01 - Trab 1](#aula-13)
+* _26-03-2024_ - [Lesson 14 - Lab 02 - Trab 2](#aula-14)
+* _267-03-2024_ - [Lesson 15 - Reflect Generics](#aula-14)
 
 ***
 
@@ -196,3 +199,15 @@ public interface org.junit.Test extends java.lang.annotation.Annotation{...}
   * e.g. `@property:MapProp("from") val country: String`
 * Specify the allowed elements with the `@Target` annotation.
 * Enhance `NaiveMapper` to map properties to parameters with different name through the annotation `@MapProp`
+
+## <a name="aula-15">Lesson 15 - Reflect Generics</a>
+
+* `NaiveMapper`recursive mapping complex type properties with auxiliary
+`NaiveMapper` instances.
+* Mapping instances of `List`
+* E.g. from a property of type `List<Song>`
+  * `prop.returnType.classifier` is `List::class`
+  * `prop.returnType.arguments[0].type` is `typeOf<Song>`
+  * `prop.returnType.arguments[0].type.classifier` is `Song::class`
+
+  
