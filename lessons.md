@@ -12,15 +12,17 @@
 * _18-03-2024_ - [Lesson 11 - NaiveMapper](#aula-11)
 * _19-03-2024_ - [Lesson 12 - Annotations](#aula-12)
 * _26-03-2024_ - Lesson 13 - Lab 01 - Trab 1
-* _26-03-2024_ - Lesson 14 - Lab 02 - Trab 2
+* _26-03-2024_ - Lesson 14 - Lab 02 - Trab 1
 * _27-03-2024_ - [Lesson 15 - Reflect Generics](#aula-14)
-* _08-04-2024_ - Lesson 16 - Lab 01 - Trab 3
-* _08-04-2024_ - Lesson 17 - Lab 02 - Trab 4
+* _08-04-2024_ - Lesson 16 - Lab 03 - Trab 1
+* _08-04-2024_ - Lesson 17 - Lab 04 - Trab 1
 * _09-04-2023_ - [Lesson 18 -  Reflection Exercises](#aula-18)
 * _15-04-2023_ - [Lesson 19 -  Bytecode](#aula-19)
 * _15-04-2023_ - [Lesson 20 -  Metaprogramming and Cojen Maker](#aula-20)
 * _16-04-2023_ - [Lesson 21 -  NaiveMapper Dynamic](#aula-21)
-
+* _22-04-2024_ - Lesson 22 - Lab 03 - Trab 2
+* _22-04-2024_ - Lesson 23 - Lab 04 - Trab 2
+* _23-04-2023_ - [Lesson 24 - Benchmarking](#aula-24)
 
 ***
 
@@ -354,3 +356,40 @@ Java Reflect `<interop>` Kotlin Reflect:
 * Annotation `@JvmOverloads` -- Instructs the Kotlin compiler to generate overloads for a function that substitute default parameter values.
 * `javac -parameters` - Generates metadata for reflection on method parameters.
   * Gradle : `tasks.compileKotlin { kotlinOptions { javaParameters = true } }`
+
+## <a name="aula-24">Lesson 24 - Benchmarking</a>
+
+* Benchmark - assess the relative performance
+* Benchmark **!=** Unit Tests
+* A naif approach - direct measurement, e.g.
+  * `measureTimeMillis {  logger.log(Student(...)) }.also { println("logger.log() took $it millis"); }`
+* Some Problems: 
+  1. Mixing domain instantiation (i.e. `Student`) with operation execution `logger.log()`.
+  1. First execution includes Jitter overhead and misses optimizations.
+  1. Milliseconds could not be accurate  enough.
+  1. IO may be orders of magnitude slower than `log` operation itself
+  1. IDE (e.g. InteliJ) may induce other overheads.
+  1. Absolute results in milliseconds may vary on different hardware environments. 
+  1. `System.currentTimeMillis()` includes a System call with implicit overhead.
+  1. Garbage Collector may degrade performance  
+* Minimize side effects: 
+  1. Remove domain instantiation from operation measurement 
+  1. Include warm-up => Optimizations may improve performance 
+  1. Measure the total execution of several iterations rather than several measurements of single executions.
+  1. Avoid IO => Mocking IO 
+  1. Avoid extra tools such as IDE (e.g. InteliJ), gradle, or other => run directly on VM (e.g. `java`)
+  1. Baseline => How much can we improve performance?
+  1. _same as 3._
+  1. GC => Run several iterations and discard most divergent results.
+* JMH - Java Microbenchmark Harness.
+* Benchmark tests annotated with `@Benchmark`.
+* [JMH Gradle Plugin](https://github.com/melix/jmh-gradle-plugin)
+* `gradlew jmhJar`
+* `java -jar <path to JAR> -f 1 -wi 4 -i 4 -w 2 -r 2 -tu ms`:
+  * `-f` - forks
+  * `-wi` - warm-up iterations
+  * `-i` - iterations
+  * `-w` - each warm-up iteration duration
+  * `-r` - each iteration duration
+  * `-tu` - time unit
+
