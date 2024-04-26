@@ -20,8 +20,8 @@
 * _15-04-2023_ - [Lesson 19 -  Bytecode](#aula-19)
 * _15-04-2023_ - [Lesson 20 -  Metaprogramming and Cojen Maker](#aula-20)
 * _16-04-2023_ - [Lesson 21 -  NaiveMapper Dynamic](#aula-21)
-* _22-04-2024_ - Lesson 22 - Lab 03 - Trab 2
-* _22-04-2024_ - Lesson 23 - Lab 04 - Trab 2
+* _22-04-2024_ - Lesson 22 - Lab 05 - Trab 2
+* _22-04-2024_ - Lesson 23 - Lab 06 - Trab 2
 * _23-04-2023_ - [Lesson 24 - Benchmarking](#aula-24)
 
 ***
