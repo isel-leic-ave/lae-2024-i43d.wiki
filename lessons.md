@@ -409,8 +409,18 @@ Java Reflect `<interop>` Kotlin Reflect:
   * After the _terminal operation_ we cannot chain any  intermediate operation.
 ***
 * **Query Example**: `Distinct weather descriptions in rainy days`.
-* `weatherData.map { it.weatherDesc }.filter { it.lowercase().contains("rain") }.distinct()`
-* `weatherData.filter { it.weatherDesc.lowercase().contains("rain") }.map { it.weatherDesc }.distinct()`
+```kotlin
+weatherData
+  .map { it.weatherDesc }
+  .filter { it.lowercase().contains("rain") }
+  .distinct()
+```
+```kotlin
+weatherData
+  .filter { it.weatherDesc.lowercase().contains("rain") }
+  .map { it.weatherDesc }
+  .distinct()
+```
 * The order of _intermediate operations_ in the pipeline may impact performance.
 * Custom implementation of an equivalent `eagerMap` and `eagerFilter`.
 ***
