@@ -23,6 +23,8 @@
 * _22-04-2024_ - Lesson 22 - Lab 05 - Trab 2
 * _22-04-2024_ - Lesson 23 - Lab 06 - Trab 2
 * _23-04-2023_ - [Lesson 24 - Benchmarking](#aula-24)
+* _29-04-2024_ - Lesson 25 - Lab 07 - Trab 2
+* _29-04-2024_ - Lesson 26 - Lab 08 - Trab 2
 
 ***
 
@@ -392,4 +394,32 @@ Java Reflect `<interop>` Kotlin Reflect:
   * `-w` - each warm-up iteration duration
   * `-r` - each iteration duration
   * `-tu` - time unit
+
+## <a name="aula-27">Lesson 27 - Sequences</a>
+
+* [**Collection Pipeline**](https://martinfowler.com/articles/collection-pipeline/) -
+  "_organize some computation as a sequence of operations which compose by taking
+  a collection as output of one operation and feeding it into the next._"
+  * e.g. **method chaining**: `students.filter(...).map(...).distinct(...).count()`
+  * e.g. **nested function**: `(count(remove-duplicates(mapcar #'map-function(remove-if-not ...))))`
+* Collection pipeline: 
+  * `Data Source` `-->` `Intermediate Operation*` `-->` `Terminal Operation`
+  * May have many _intermediate operations_.
+  * After the _terminal operation_ we cannot chain any  intermediate operation.
+***
+* **Query Example**: `Distinct weather descriptions in rainy days`.
+* `weatherData.map { it.weatherDesc }.filter { it.lowercase().contains("rain") }.distinct()`
+* `weatherData.filter { it.weatherDesc.lowercase().contains("rain") }.map { it.weatherDesc }.distinct()`
+* The order of _intermediate operations_ in the pipeline may impact performance.
+* Custom implementation of an equivalent `eagerMap` and `eagerFilter`.
+***
+* Kotlin 2 distinct APIs for _collections pipeline_: Iterable _versus_ Sequences
+* Collections are _eager_ with **horizontal** processing
+* Sequences are _lazy_ with **vertical** processing and **can be** infinite.
+* Marble diagrams:
+  * Time/Data is horizontally from left to right.
+  * Operations flow vertically, representing the sequence of operations applied to the data stream
+* Implementing `convert` and `where` equivalent to the **eager** version of `map` and `filter`.
+
+
 
