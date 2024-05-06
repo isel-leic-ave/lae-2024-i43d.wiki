@@ -25,6 +25,7 @@
 * _23-04-2023_ - [Lesson 24 - Benchmarking](#aula-24)
 * _29-04-2024_ - Lesson 25 - Lab 07 - Trab 2
 * _29-04-2024_ - Lesson 26 - Lab 08 - Trab 2
+* _06-05-2023_ - [Lesson 27 - Sequences](#aula-27)
 
 ***
 
