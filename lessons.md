@@ -430,7 +430,6 @@ weatherData
 * Marble diagrams:
   * Time/Data is horizontally from left to right.
   * Operations flow vertically, representing the sequence of operations applied to the data stream
-* Implementing `convert` and `where` equivalent to the **eager** version of `map` and `filter`.
 
 
 
