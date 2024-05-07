@@ -452,4 +452,6 @@ weatherData
 * [`sequence`](https://kotlinlang.org/docs/sequences.html#from-chunks) - Builds a Sequence lazily _yielding_ values one by one.
 * `suspend fun yield(value: T)` - Yields a value to the `Iterator` being built and **suspends** until the next value is requested.
 * Example: Implementing alternative `yieldFilter` in 3 lines using the yield.
-
+***
+* Homework:
+  * Implement `lazyDistinct` and `yieldDistinct` using an explicit Iterator implementation and the Kotlin `yield` feature, respectively.
