@@ -27,6 +27,7 @@
 * _29-04-2024_ - Lesson 26 - Lab 08 - Trab 2
 * _06-05-2023_ - [Lesson 27 - Sequences](#aula-27)
 * _06-05-2023_ - [Lesson 28 - Lazy processing, generators and `yield` operator](#aula-28)
+* _07-05-2023_ - [Lesson 29 - Exercises with lazy sequences](#aula-29)
 
 ***
 
@@ -455,3 +456,8 @@ weatherData
 ***
 * Homework:
   * Implement `lazyDistinct` and `yieldDistinct` using an explicit Iterator implementation and the Kotlin `yield` feature, respectively.
+
+## <a name="aula-29">Lesson 29 - Exercises with lazy sequences</a>
+
+1. `fun <T> Sequence<T>.concat(other: Sequence<T>) = Sequence<T>`
+2. `fun <T : Any?> Sequence<T>.collapse() = Sequence<T>`
