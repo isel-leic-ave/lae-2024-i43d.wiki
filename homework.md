@@ -69,7 +69,7 @@ public static void main(String[] args) {
 </tr>
 </table>
 
-## Homework 03 - Reflection (_14-3-2023_)
+## Homework 03 - Reflection (_14-3-2024_)
 
 The program [App.kt from
 lesson09-TPC](https://github.com/isel-leic-ave/lae-2024-i43d/blob/main/lesson09-TPC/src/main/kotlin/pt/isel/App.kt)
@@ -132,8 +132,12 @@ fun Point.print(): kotlin.Unit
 fun Point.equals(kotlin.Any?): kotlin.Boolean
 ```
 
-## Homework 04 - Cojen Maker (_15-4-2023_)
+## Homework 04 - Cojen Maker (_15-4-202_)
 
 Replace the reflect invocation to `mul` in `lesson20-cojen-maker` with an interface call.
 To that end, make the dynamic type implement an interface with a method `int mul(int)`and
 then you may cast `receiver` to your interface and call `mull` directly.
+
+## Homework 05 - `lazyDistinct` and `yieldDistinct` (_06-5-2024_)
+
+Implement `lazyDistinct` and `yieldDistinct` using an explicit Iterator implementation and the Kotlin `yield` feature, respectively.
