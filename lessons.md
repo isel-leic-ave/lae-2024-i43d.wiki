@@ -473,8 +473,29 @@ weatherData
 ## <a name="aula-32">Lesson 32 - Deconstructing yield</a>
 
 * `Continuation<T>`
-* `resumeWith(result: Result<Unit>)``
+* `resumeWith(result: Result<Unit>)`
 * Suspension points and State Machine
 * Custom implementation of `SequenceBuilderIterator`
 * Auxiliary interface `Yieldable`
+
+## <a name="aula-33">Lesson 33 - Suspend Functions</a>
+
+* Example cast `fetchSuspend(String)` in `fetchCps(url: String, onComplete: Continuation<String>): Any` 
+* Example cast `fetchCps(url: String, onComplete: Continuation<String>): Any` to:
+  * `suspend (String) -> String`
+* Example state machine in `fetchManyCps`
+* Turn lazy in: `fetchManyCpsLazy(...) : Sequence<String>`
+* Implement `FetchManyCpsIterator(): Continuation<String>, Iterator<String>`
+
+## <a name="aula-33">Lesson 33 - Lazy Iterator Builder with Suspend Functions</a>
+
+* Implement `FetchManySuspendIterator` field `nextContinuation` to resume `block()`
+* Leverage `suspend points` to capture `Continuation` on yield.
+* Breakdown `FetchManySuspendIterator` bytecode:
+  * `TABLESWITCH`
+  * anonymous inner class `FetchManySuspendIterator$block$1`
+  * `FetchManySuspendIterator$block$1` field `label`
+  * `FetchManySuspendIterator$block$1` fun `invokeSuspend` => `block()`
+
+
 
