@@ -28,6 +28,9 @@
 * _06-05-2023_ - [Lesson 27 - Sequences](#aula-27)
 * _06-05-2023_ - [Lesson 28 - Lazy processing, generators and `yield` operator](#aula-28)
 * _07-05-2023_ - [Lesson 29 - Exercises with lazy sequences](#aula-29)
+* _13-05-2024_ - Lesson 30 - Lab 08 - Trab 3
+* _13-05-2024_ - Lesson 31 - Lab 09 - Trab 3
+* _14-05-2024_ - [Lesson 32 - Deconstructing yield](#aula-32)
 
 ***
 
@@ -466,3 +469,12 @@ weatherData
 
 1. `fun <T> Sequence<T>.concat(other: Sequence<T>) = Sequence<T>`
 2. `fun <T : Any?> Sequence<T>.collapse() = Sequence<T>`
+
+## <a name="aula-32">Lesson 32 - Deconstructing yield</a>
+
+* `Continuation<T>`
+* `resumeWith(result: Result<Unit>)``
+* Suspension points and State Machine
+* Custom implementation of `SequenceBuilderIterator`
+* Auxiliary interface `Yieldable`
+
