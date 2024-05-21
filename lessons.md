@@ -31,6 +31,9 @@
 * _13-05-2024_ - Lesson 30 - Lab 08 - Trab 3
 * _13-05-2024_ - Lesson 31 - Lab 09 - Trab 3
 * _14-05-2024_ - [Lesson 32 - Deconstructing yield](#aula-32)
+* _20-05-2024_ - [Lesson 33 - Suspend Functions](#aula-33)
+* _20-05-2024_ - [Lesson 34 - Lazy Iterator Builder with Suspend Functions](#aula-34)
+* _21-05-2024_ - Lesson 35 - Lab 10 - Trab 3
 
 ***
 
