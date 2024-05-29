@@ -36,6 +36,7 @@
 * _21-05-2024_ - Lesson 35 - Lab 10 - Trab 3
 * _27-05-2024_ - [Lesson 36 - Garbage Collector](#aula-36)
 * _27-05-2024_ - [Lesson 37 - Closeable](#aula-37)
+* _28-05-2024_ - [Lesson 38 - Cleaner](#aula-38)
 
 ***
 
